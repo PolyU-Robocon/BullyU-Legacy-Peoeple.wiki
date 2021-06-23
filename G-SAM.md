@@ -1,6 +1,9 @@
 `No body can harness a cable in this lab` (G SAM) 
 <div style="display: table-cell;text-align: left; padding: 1em; vertical-align: middle;"><span style="font-size: 24px;">No body can harness a cable in this lab</span><span class="template-ruby-hidden">（G SAM）</div>
-No body can harness a cable in this lab (G SAM) 
+No body can harness a cable in this lab (G SAM)   
+
+<del>(Sam: I mean... If you think you can make the cable better and more stable than factory's machine, go ahead.  
+I personally values engineer's time more, nobody should not waste their time dealing with stupid cable wire stable, just buy it ffs.)
 
 `Why you refuse to use the latest product from Western Germany, and have to use this rubbish RS232 module from...`(William, unknown source)
 
@@ -13,14 +16,16 @@ The Great Conqueror of Third Floor and the Forever King of the Very Great Third 
 * **Industrial Systems** Engineer
 ## 萌點
 * harness cable
-* solder cable to PCB
-* use hot glue on every thing
+* solder cable to PCB    
+<del>(Sam: If you dont have a dedicated connector to use, sometimes you gotta do what you gotta do.)
+* use hot glue on every thing 
 * all terminal block PCB
-* love CCC and its AI theory 
-* love IC Support
+* love CCC and its AI theory    
+<del>(Sam: Lawrence is retarded, he always want to add AI/machine learning to every fucking thing. I wont be surprised if he want to add AI/machine learning to a bottle of fucking water )
+* love IC Support    <del>(Sam: No, IC is on99, stay away from IC if possible, there are people in there you will want to avoid at all cost)
 * love AMA
 * very good at Math 
-* afraid of USU Spy
+* afraid of USU Spy     <del>(Sam: Now I am more afraid of trash members comparing to UST spies to be honest)
 
 ## Occupation
 Industrial and Systems Engine**er**(2017-2020)
@@ -48,7 +53,7 @@ Firmware very custom, sometime with bug
 ## The power of G
 G everything
 ## G board
-Design by William under G Sam request. 
+Design by William under G Sam request.  <del>(Sam: Thanks)
 
 According some unknown source, the PCB board is full of terminal block, and the weakness is its Step-down module  
 
@@ -61,10 +66,10 @@ A powerful control methods
 # 人際關係
 ## CCC
 Sam love it/him/she that it 
-## AMA1110/AMA1120/AMA2111/AMA2112
+## AMA1110/AMA1120/AMA2111/AMA2112    <del>(Sam: I dont even get to take AMA2112... Glad I dont need to)
 the most beloved subjects by Sam
 ## USU Spy
-Sam seems to afraid of it but not sure of it/him/she exist.
+Sam seems to afraid of it but not sure of it/him/she exist.   <del>(Sam: Well.... Trash member does exists tho)
 ## William
 1. The most beloved PCB Engineer
 1. The most beloved PCB Engineer
