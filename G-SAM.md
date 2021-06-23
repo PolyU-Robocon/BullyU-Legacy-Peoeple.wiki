@@ -22,10 +22,10 @@ The Great Conqueror of Third Floor and the Forever King of the Very Great Third 
 * all terminal block PCB
 * love CCC and its AI theory    
 <del>(Sam: Lawrence is retarded, he always want to add AI/machine learning to every fucking thing. I wont be surprised if he want to add AI/machine learning to a bottle of fucking water )
-* love IC Support    <del>(Sam: No, IC is on99, stay away from IC if possible, there are people in there you will want to avoid at all cost)
+* love IC Support    <del>(Sam: No, IC is on99, stay away from IC, there are people in there you will want to avoid at all cost)
 * love AMA
 * very good at Math 
-* afraid of USU Spy     <del>(Sam: Now I am more afraid of trash members comparing to UST spies to be honest)
+* afraid of USU Spy     <del>(Sam: Now I am more afraid of trash members compared to UST spies to be honest)
 
 ## Occupation
 Industrial and Systems Engine**er**(2017-2020)
