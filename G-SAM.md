@@ -66,8 +66,9 @@ A powerful control methods
 # 人際關係
 ## CCC
 Sam love it/him/she that it 
-## AMA1110/AMA1120/AMA2111/AMA2112    <del>(Sam: I dont even get to take AMA2112... Glad I dont need to)
+## AMA1110/AMA1120/AMA2111/AMA2112    
 the most beloved subjects by Sam
+<del>(Sam: I dont even get to take AMA2112... Glad I dont need to)
 ## USU Spy
 Sam seems to afraid of it but not sure of it/him/she exist.   <del>(Sam: Well.... Trash member does exists tho)
 ## William
