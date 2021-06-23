@@ -3,7 +3,7 @@
 No body can harness a cable in this lab (G SAM)   
 
 <del>(Sam: I mean... If you think you can make the cable better and more stable than factory's machine, go ahead.  
-I personally values engineer's time more, nobody should not waste their time dealing with stupid cable wire stable, just buy it ffs.)
+I personally values engineer's time more, nobody should not waste their time dealing with stupid cable wire, just buy it ffs.)
 
 `Why you refuse to use the latest product from Western Germany, and have to use this rubbish RS232 module from...`(William, unknown source)
 
