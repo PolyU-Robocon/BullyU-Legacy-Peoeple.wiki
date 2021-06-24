@@ -61,8 +61,8 @@ According some unknown source, the PCB board is full of terminal block, and the 
 very little data about it,  because it is not open-source
 ## Sammy Auto
 A powerful control methods
-## 工業 系統 工師
-`工業(啪啪) 系統(啪啪) 工師(啪啪)`   
+## 工業 系統 工程師
+`工業(啪啪) 系統(啪啪) 工程師(啪啪)`   
 
 err.. not so effective?
 ## third floor killer
