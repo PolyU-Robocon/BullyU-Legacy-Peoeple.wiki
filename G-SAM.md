@@ -5,7 +5,7 @@ No body can harness a cable in this lab (G SAM)
 <del>(Sam: I mean... If you think you can make the cable better and more stable than factory's machine, go ahead.  
 I personally values engineer's time more, nobody should not waste their time dealing with stupid cable wire, just buy it ffs.)
 
-`Why you refuse to use the latest product from Western Germany, and have to use this rubbish RS232 module from...`(William, unknown source)
+`Why you refuse to use the latest product from Western Germany, and have to use this rubbish RS232 module from...`(Donald , unknown source)
 
 # Basic Info.
 ## 本名
@@ -21,11 +21,11 @@ The Great Conqueror of Third Floor and the Forever King of the Very Great Third 
 * use hot glue on every thing 
 * all terminal block PCB
 * love CCC and its AI theory    
-<del>(Sam: Lawrence is retarded, he always want to add AI/machine learning to every fucking thing. I wont be surprised if he want to add AI/machine learning to a bottle of fucking water )
+<del>(Sam: CCC is retarded, he always want to add AI/machine learning to every fucking thing. I wont be surprised if he want to add AI/machine learning to a bottle of fucking water )
 * love IC Support    <del>(Sam: No, IC is on99, stay away from IC, there are people in there you will want to avoid at all cost)
 * love AMA
 * very good at Math 
-* afraid of USU Spy     <del>(Sam: Now I am more afraid of trash members compared to UST spies to be honest)
+* afraid of USU Spy     <del>(Sam: Now I am more afraid of trash members compared to USU spies to be honest)
 
 ## Occupation
 Industrial and Systems Engine**er**(2017-2020)
