@@ -21,7 +21,7 @@ The Great Conqueror of Third Floor and the Forever King of the Very Great Third 
 * use hot glue on every thing 
 * all terminal block PCB
 * love CCC and its AI theory    
-<del>(Sam: CCC is retarded, he always want to add AI/machine learning to every fucking thing. I wont be surprised if he want to add AI/machine learning to a bottle of fucking water )
+<del>(Sam: CCC is retarded, she/he always want to add AI/machine learning to every fucking thing. I wont be surprised if she/he want to add AI/machine learning to a bottle of fucking water )
 * love IC Support    <del>(Sam: No, IC is on99, stay away from IC, there are people in there you will want to avoid at all cost)
 * love AMA
 * very good at Math 
