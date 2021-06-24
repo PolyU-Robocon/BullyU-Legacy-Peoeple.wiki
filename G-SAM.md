@@ -66,7 +66,7 @@ A powerful control methods
 
 err.. not so effective?
 ## third floor killer
-(data have been deleted)
+[(data have been deleted)](https://www.facebook.com/PolyUniSecrets/posts/2160828683970185/)
 # 人際關係
 ## CCC
 Sam love it/him/she that it 
