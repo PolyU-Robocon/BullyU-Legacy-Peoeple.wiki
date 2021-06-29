@@ -5,7 +5,8 @@
 ### 別號
 * William
 * William what should I do, my PCB have problem.
-* William can you back, something burn
+* William can you come back, something burn
+* 1080ti Holder(Unknown Source)
 ## 萌點
 * like G Sam
 * love CCC and its teaching
