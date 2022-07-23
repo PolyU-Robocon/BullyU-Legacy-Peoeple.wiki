@@ -15,8 +15,8 @@
 * love mbed
 
 ## Occupation
-唉呀 Engineer(2017-2020) Role: Electrongrammer 
-Master of 唉呀 Engineer(2021-now)  
+唉呀 Engineer(2017-2020) Role: Electrongrammer    
+Master of 唉呀 Engineer(2020-2022)  
 PCB True Master   
 <del>C....(1d..)   
 <del>A....(6m.. ?)   
